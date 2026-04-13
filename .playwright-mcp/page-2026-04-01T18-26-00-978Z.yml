@@ -1,0 +1,37 @@
+- generic [ref=e2]:
+  - generic [ref=e4]:
+    - link [ref=e5] [cursor=pointer]:
+      - /url: https://www.bitrix24.com.br
+    - generic [ref=e6]: Seu espaço de trabalho ideal
+  - generic [ref=e14]:
+    - generic [ref=e16]:
+      - heading "Faça login em crepaldi.bitrix24.com.br" [level=2] [ref=e17]
+      - generic [ref=e61]:
+        - generic "lurdisson@gmail.com" [ref=e67]
+        - heading "Senha" [level=4] [ref=e68]
+        - textbox [active] [ref=e72]
+        - button "Continuar" [ref=e73] [cursor=pointer]:
+          - generic [ref=e74]: Continuar
+        - generic [ref=e75]:
+          - generic [ref=e76]:
+            - checkbox "Lembrar-me" [checked] [ref=e77]
+            - generic [ref=e78] [cursor=pointer]: Lembrar-me
+          - button "Esqueceu sua senha" [ref=e79] [cursor=pointer]:
+            - generic [ref=e80]: Esqueceu sua senha
+    - generic [ref=e42]:
+      - generic [ref=e43]: Login por código QR
+      - generic [ref=e44]: Escaneie o código QR e siga o link para fazer login no Bitrix24.
+      - generic "https://b24.to/a/s1/cloud_www/XSewXMANrumhpcMVqwgwAP1Gyae5CUOe/" [ref=e46]:
+        - img "Scan me!" [ref=e47]
+      - generic [ref=e48]:
+        - link [ref=e49] [cursor=pointer]:
+          - /url: "#"
+        - link [ref=e50] [cursor=pointer]:
+          - /url: "#"
+  - generic [ref=e51]:
+    - generic [ref=e52]:
+      - generic [ref=e54] [cursor=pointer]: Português (Brasileiro)
+      - link "Privacy Policy" [ref=e56] [cursor=pointer]:
+        - /url: https://www.bitrix24.com.br/privacy/
+    - button "Ajuda" [ref=e58] [cursor=pointer]:
+      - generic [ref=e60]: Ajuda

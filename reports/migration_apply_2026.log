@@ -1,0 +1,690 @@
+
+============================================================
+MIGRAÇÃO DE IDs DE CAMPANHA
+============================================================
+📅 Período: 2026-01-01 a 2026-12-31
+🔄 25 IDs para migrar
+
+🔍 Buscando leads com campanha 7426 → 7416 (Massagem Cranio Facial)...
+   ✅ Nenhum lead encontrado
+
+🔍 Buscando leads com campanha 7428 → 7418 (Massagem com Pindas)...
+   ✅ Nenhum lead encontrado
+
+🔍 Buscando leads com campanha 7430 → 7420 (Massagem Relaxante)...
+   📋 49 leads encontrados
+   ✅ Lead 146748: Wania London LONDON - migrado
+   ✅ Lead 147020: Denise Cardoso - migrado
+   ✅ Lead 147688: WALESKA CARDOSO - migrado
+   ✅ Lead 147742: Lúcia Helena - migrado
+   ✅ Lead 147746: MARIA TEREZA DIAS LEITE Tereza - migrado
+   ✅ Lead 148438: Cleanil - Retenção - migrado
+   ✅ Lead 148504: Izis Rodrigues - migrado
+   ✅ Lead 152612: PATRICIA DE OLIVEIRA GONCALVES PITA - migrado
+   ✅ Lead 152618: Sandra - migrado
+   ✅ Lead 152666: Sol️ - migrado
+   ✅ Lead 152886: +5565981126566 - Retenção - migrado
+   ✅ Lead 153034: Walquiria - migrado
+   ✅ Lead 153316: THAYS ROHEM MAGALHAES PEREIRA Magalhães - Retenção - migrado
+   ✅ Lead 153330: Izianny Abreu - migrado
+   ✅ Lead 153826: Elo Fotografia - migrado
+   ✅ Lead 154150: Keila Martins - migrado
+   ✅ Lead 154768: Sofia de Deus ⚖️ - migrado
+   ✅ Lead 154788: IONE PEREIRA DE BRITO - migrado
+   ✅ Lead 154798: Marcia Sampaio - migrado
+   ✅ Lead 155382: . - migrado
+   ✅ Lead 155448: toda Honra e toda glória - migrado
+   ✅ Lead 155980: +5565992392096 - migrado
+   ✅ Lead 156114: MARCIA REGINA DE MELO - migrado
+   ✅ Lead 156688: Marli Ribeiro - migrado
+   ✅ Lead 157420: joelia maria - migrado
+   ✅ Lead 157472: ALINE SANTOS COSTA AMORIM - migrado
+   ✅ Lead 158126: CHIMENA LOANGO COUTINHO - migrado
+   ✅ Lead 158242: Ana Paula Tavares - migrado
+   ✅ Lead 158652: Josiele Santos - migrado
+   ✅ Lead 158946: Andreia - Clinica SPA - API Oficial - migrado
+   ✅ Lead 159570: Dany - migrado
+   ✅ Lead 159630: Fabiana Carvalho - migrado
+   ✅ Lead 159794: Rosemira Costa - migrado
+   ✅ Lead 159960: Sonia Sonia - migrado
+   ✅ Lead 160128: Henriete Albuquerque - migrado
+   ✅ Lead 160198: Marìa SOUZA - migrado
+   ✅ Lead 160474: Alci Moretti - Retenção - migrado
+   ✅ Lead 160516: Wania London LONDON - migrado
+   ✅ Lead 160652: Atual Assessoria - migrado
+   ✅ Lead 160660: Anny ️ - Retenção - migrado
+   ✅ Lead 161070: Helen Duarte - Clinica SPA - API Oficial - migrado
+   ✅ Lead 161126: Thatiane Alves - migrado
+   ✅ Lead 161894: Annelyze Rondon - migrado
+   ✅ Lead 161912: Andreia Cristina - Clinica SPA - API Oficial - migrado
+   ✅ Lead 162186: VANESSA CRISTINA FERREIRA DAS NEVES - migrado
+   ✅ Lead 162326: MCA - Clinica SPA - API Oficial - migrado
+   ✅ Lead 162342: Joana D&#039;arc - Clinica SPA - API Oficial - migrado
+   ✅ Lead 162924: SHEILA CRISTINA SOUZA PEREIRA LIMA - migrado
+   ✅ Lead 162994: Hildete/Bradesco Seguros - Clinica SPA - API Oficial - migrado
+
+🔍 Buscando leads com campanha 7302 → 7300 (Day Spa de Aniversário)...
+   📋 22 leads encontrados
+   ✅ Lead 146762: Tatiane Bonutti - migrado
+   ✅ Lead 146768: Laura - migrado
+   ✅ Lead 146770: Daniela (ellatranni) - migrado
+   ✅ Lead 146984: Bruna Verissimo Copy - migrado
+   ✅ Lead 147240: Bruna Mogiano Silva - migrado
+   ✅ Lead 147246: Gicelia - migrado
+   ✅ Lead 147426: Maelly - migrado
+   ✅ Lead 148100: Isa - migrado
+   ✅ Lead 148110: Thalita Peres - migrado
+   ✅ Lead 148122: Maria - migrado
+   ✅ Lead 148152: Hevelyn - Retenção - migrado
+   ✅ Lead 148188: Gallagher - migrado
+   ✅ Lead 148422: Franciele - migrado
+   ✅ Lead 148528: Camila Senna - migrado
+   ✅ Lead 151108: Clara - migrado
+   ✅ Lead 151148: +5565992933881 - migrado
+   ✅ Lead 151652: ISADORA LAIS TAVARES FILGUEIRA DOS SANTOS - migrado
+   ✅ Lead 152136: Keytt ️ - migrado
+   ✅ Lead 152148: Emilly Toledo - migrado
+   ✅ Lead 155506: 5565996877124 - Retenção - migrado
+   ✅ Lead 156808: Wellen Elaine - Retenção - migrado
+   ✅ Lead 158374: Gisele Sales - migrado
+
+🔍 Buscando leads com campanha 7434 → 7424 (Geral)...
+   ✅ Nenhum lead encontrado
+
+🔍 Buscando leads com campanha 7690 → 7688 (Face Skin Koreano)...
+   📋 16 leads encontrados
+   ✅ Lead 146746: Maria Sil️ - migrado
+   ✅ Lead 147086: Vanessa Guedes - migrado
+   ✅ Lead 151268: +5565996732466 - migrado
+   ✅ Lead 153648: +55 65 8136-2210 - migrado
+   ✅ Lead 153656: Selma Braga - migrado
+   ✅ Lead 154120: Ronara - Retenção - migrado
+   ✅ Lead 154174: Geisa Maria - migrado
+   ✅ Lead 154376: . - migrado
+   ✅ Lead 154588: Andréa Rey - migrado
+   ✅ Lead 154796: Marcia - migrado
+   ✅ Lead 155312: Elizangela Cosine - migrado
+   ✅ Lead 155356: Luana Cruz - Retenção - migrado
+   ✅ Lead 155422: Juju Índia - migrado
+   ✅ Lead 155458: Wilza - migrado
+   ✅ Lead 156048: ⋆ - migrado
+   ✅ Lead 156774: ℰ ℛℴ - migrado
+
+🔍 Buscando leads com campanha 7720 → 7718 (Chikungunya)...
+   ✅ Nenhum lead encontrado
+
+🔍 Buscando leads com campanha 7348 → 7346 (Ultraforme III)...
+   📋 27 leads encontrados
+   ✅ Lead 146760: Silvana - migrado
+   ✅ Lead 148566: Elizangela - Retenção - migrado
+   ✅ Lead 149736: Eliane Ribeiro - Bela Laser - migrado
+   ✅ Lead 149878: Lia Shigaki - migrado
+   ✅ Lead 151030: Ana Maria - migrado
+   ✅ Lead 151518: Zima Matildes Da Rocha - migrado
+   ✅ Lead 151602: Rosimeire - Bela Laser - migrado
+   ✅ Lead 152632: AUDILEIA RITA AZEVEDO MIRANDA - Retenção - migrado
+   ✅ Lead 152646: +5565999187775 Daniely - migrado
+   ✅ Lead 153700: Raimunda - Bela Laser - migrado
+   ✅ Lead 154642: Terezinha De Lurdes Pires - Retenção - migrado
+   ✅ Lead 154680: Rosângela Camarço - Retenção - migrado
+   ✅ Lead 155436: Larissa Mendes Bizinoto - Bela Laser - migrado
+   ✅ Lead 156974: Ana Carolina - migrado
+   ✅ Lead 156988: roupas e acessórios - Bela Laser - migrado
+   ✅ Lead 157076: ALEXANDRA ANA DE ALVARENGA - migrado
+   ✅ Lead 157424: Suzi Arruda - Retenção - migrado
+   ✅ Lead 157802: Convidado - Bela Laser - migrado
+   ✅ Lead 157922: JAQUELINE MOURAO SILVA OURIVES - Retenção - migrado
+   ✅ Lead 159188: christiany Rocha - Bela Laser - migrado
+   ✅ Lead 159506: ELIZETE ALVES - Retenção - migrado
+   ✅ Lead 159806: Edoilde - Bela Laser - migrado
+   ✅ Lead 160130: Roseli C M Hiller - Bela Laser - migrado
+   ✅ Lead 160236: Laura Silva - Bela Laser - migrado
+   ✅ Lead 161402: Convidado - Bela Laser - migrado
+   ✅ Lead 161454: Leonildes - migrado
+   ✅ Lead 162538: IZAURA DOS SANTOS VIEIRA - migrado
+
+🔍 Buscando leads com campanha 7324 → 7322 (Limpeza de Pele)...
+   ✅ Nenhum lead encontrado
+
+🔍 Buscando leads com campanha 7412 → 7410 (Fotona)...
+   ✅ Nenhum lead encontrado
+
+🔍 Buscando leads com campanha 7342 → 7340 (Volnewmer)...
+   📋 39 leads encontrados
+   ✅ Lead 148054: +55 65 9214-6508 - migrado
+   ✅ Lead 148518: Cris - migrado
+   ✅ Lead 151520: Marli Walker - migrado
+   ✅ Lead 152126: Maria Ruth - migrado
+   ✅ Lead 152356: Marilza - migrado
+   ✅ Lead 152592: Marcia - migrado
+   ✅ Lead 152598: Naiara Magalhães - migrado
+   ✅ Lead 152620: hildileide cardoso - migrado
+   ✅ Lead 153328: Edi - migrado
+   ✅ Lead 153604: Regina Arruda - Clinica SPA - API Oficial - migrado
+   ✅ Lead 154170: PATRICIA LOPES VICENTE - migrado
+   ✅ Lead 154654: Ieda Gonçalves - migrado
+   ✅ Lead 154736: Tuca - migrado
+   ✅ Lead 154754: Neia - migrado
+   ✅ Lead 155196: JOAO GABRIEL OBICI ARRUDA - Retenção - migrado
+   ✅ Lead 155260: LUCIANA MARIA DOS SANTOS PRATES - migrado
+   ✅ Lead 155340: Anancy Amorim - Retenção - migrado
+   ✅ Lead 155394: +55 65 9669-7083 - migrado
+   ✅ Lead 155456: +55 66 9911-4472 Lage - migrado
+   ✅ Lead 155486: Elisangela Amorim - migrado
+   ✅ Lead 156008: Mara Moreira Giacon - migrado
+   ✅ Lead 156016: Shirley - migrado
+   ✅ Lead 156254: Ivanete Rodrigues Da Cruz - migrado
+   ✅ Lead 156322: FABRICIA DINIZ FRANCA SANTOS - migrado
+   ✅ Lead 156526: Milka Freire - Retenção - migrado
+   ✅ Lead 156616: Lucinha E IZABELLa - migrado
+   ✅ Lead 156692: Lucineia Vicente - migrado
+   ✅ Lead 157406: venades - migrado
+   ✅ Lead 157438: nunca humilha ninguém - migrado
+   ✅ Lead 158986: Elizabete Pereira Costa D - migrado
+   ✅ Lead 159120: DÉBORA Araújo - migrado
+   ✅ Lead 159552: Rosaly - migrado
+   ✅ Lead 159564: Maristela - migrado
+   ✅ Lead 159902: Mô - migrado
+   ✅ Lead 159998: Mikaela Rodrigues - Retenção - migrado
+   ✅ Lead 160120: Síndica Edelmira - migrado
+   ✅ Lead 160174: Donatila Silva De Oliveir - migrado
+   ✅ Lead 160180: Re - migrado
+   ✅ Lead 160190: Vitoriana Morinigo - Clinica SPA - API Oficial - migrado
+
+🔍 Buscando leads com campanha 7474 → 7472 (Melasma)...
+   📋 85 leads encontrados
+   ✅ Lead 146758: Adelma️ - migrado
+   ✅ Lead 151066: GISLAINE - migrado
+   ✅ Lead 151610: Eliane Martins - migrado
+   ✅ Lead 152538: Convidado - migrado
+   ✅ Lead 152560: Elvira ✨ - migrado
+   ✅ Lead 152602: Uede Carlos - migrado
+   ✅ Lead 152604: Patricia - migrado
+   ✅ Lead 152608: Ana Paula Santos - migrado
+   ✅ Lead 152626: Cleonice Paes - migrado
+   ✅ Lead 152640: Edineia - Retenção - migrado
+   ✅ Lead 152658: Kellenlimasantossantos Sa - migrado
+   ✅ Lead 152664: Markinhos mks - migrado
+   ✅ Lead 152668: Gisele Morais - migrado
+   ✅ Lead 152698: Leide Tendas,Toldos e Coberturas - migrado
+   ✅ Lead 152774: Ana Paula - Retenção - migrado
+   ✅ Lead 152810: MIRIAN LUCIA DOMINGOS - migrado
+   ✅ Lead 152892: Karina - migrado
+   ✅ Lead 153064: Tania - Retenção - migrado
+   ✅ Lead 153138: Nilvana - migrado
+   ✅ Lead 153150: Debora BRASIL - migrado
+   ✅ Lead 153154: Elaine Alves - migrado
+   ✅ Lead 153158: paulinhoaka2019 - migrado
+   ✅ Lead 153164: Cleonice - migrado
+   ✅ Lead 153178: Ester - migrado
+   ✅ Lead 153190: Ionice - migrado
+   ✅ Lead 153218: JOEl-Rodrigues - Retenção - migrado
+   ✅ Lead 153630: Jubson Magalhaes - migrado
+   ✅ Lead 153638: Jumara - migrado
+   ✅ Lead 153650: Brasão Espetos - migrado
+   ✅ Lead 153660: Silvana Machado Silva - migrado
+   ✅ Lead 153670: Psicóloga Geovana Moreira - migrado
+   ✅ Lead 153708: Airton Sergio - migrado
+   ✅ Lead 153954: anamariadasilva1500 - migrado
+   ✅ Lead 154042: Jucilene - Clinica SPA - API Oficial - migrado
+   ✅ Lead 154134: Ana Paula - migrado
+   ✅ Lead 154146: o melhor profeta do mundo é o passado. - migrado
+   ✅ Lead 154214: Marilene - migrado
+   ✅ Lead 154282: Wagner Acacio - migrado
+   ✅ Lead 154556: Katia Gomes - migrado
+   ✅ Lead 154616: L&amp;amp;D Impressões e Gráfica Rápida - migrado
+   ✅ Lead 154652: Tony Santos - migrado
+   ✅ Lead 154706: luto pelo meu filho - migrado
+   ✅ Lead 154718: maria José - migrado
+   ✅ Lead 154762: Cristian Gazane - migrado
+   ✅ Lead 154774: Cidinha - migrado
+   ✅ Lead 154812: Cleide Cristina - migrado
+   ✅ Lead 154862: Angélica Campos - migrado
+   ✅ Lead 154888: Marcia Martins - migrado
+   ✅ Lead 155120: LILIAN REGINA BALBINA DA SILVA - migrado
+   ✅ Lead 155228: Daniel Prado - migrado
+   ✅ Lead 155246: maria0186almeida - migrado
+   ✅ Lead 155250: O.D.M.M - migrado
+   ✅ Lead 155292: Dilza Neiva - migrado
+   ✅ Lead 155300: Luciene Souza ️️ - migrado
+   ✅ Lead 155348: Valdilene Barbosa - Retenção - migrado
+   ✅ Lead 155366: Betão. - migrado
+   ✅ Lead 155368: Val Modas - migrado
+   ✅ Lead 155402: Adriana - migrado
+   ✅ Lead 155438: Crishair - migrado
+   ✅ Lead 155442: deus e fiel - migrado
+   ✅ Lead 155462: Maysa - migrado
+   ✅ Lead 155600: Rosimar souza passos - migrado
+   ✅ Lead 155726: Ilma Alves #Bia - migrado
+   ✅ Lead 155972: . - Clinica SPA - API Oficial - migrado
+   ✅ Lead 156030: Thay Princesa - migrado
+   ✅ Lead 156060: Luh - migrado
+   ✅ Lead 156062: Coworking &Arquitetura - migrado
+   ✅ Lead 156066: Andreia Laria - migrado
+   ✅ Lead 156148: nila souza - migrado
+   ✅ Lead 156152: Vanessa - migrado
+   ✅ Lead 156302: Bem Está - migrado
+   ✅ Lead 156406: Eliane Padilha de Arruda - migrado
+   ✅ Lead 156464: Sandra - migrado
+   ✅ Lead 156536: MercadoMix @flavinhacakes - Clinica SPA - API Oficial - migrado
+   ✅ Lead 156652: Lyzandra - Retenção - migrado
+   ✅ Lead 156710: GV - migrado
+   ✅ Lead 156778: Thiago Henrique - migrado
+   ✅ Lead 156932: Karolliny - Clinica SPA - API Oficial - migrado
+   ✅ Lead 156942: ☺️Ressignificar - migrado
+   ✅ Lead 156958: Fernanda - migrado
+   ✅ Lead 157092: Fernanda (Nanda) - migrado
+   ✅ Lead 157100: Joana Maria Reis - migrado
+   ✅ Lead 157158: CAROLINE PORTELA LEITE Portela - migrado
+   ✅ Lead 157396: Emir jose Perez alfonzo - migrado
+   ✅ Lead 157416: Raquel Gomes - migrado
+
+🔍 Buscando leads com campanha 7714 → 7712 (Pure Skin Ritual)...
+   ✅ Nenhum lead encontrado
+
+🔍 Buscando leads com campanha 7704 → 7700 (Drenagem)...
+   ✅ Nenhum lead encontrado
+
+🔍 Buscando leads com campanha 3306 → 3720 (Depilação a Laser)...
+   📋 142 leads encontrados
+   ✅ Lead 146752: hemilly - migrado
+   ✅ Lead 148220: Arianny - migrado
+   ✅ Lead 148326: IZA KAROL GOMES LUZARDO PIZZA - migrado
+   ✅ Lead 149718: Jessica Martins - migrado
+   ✅ Lead 149776: Rayssa Gabrielle - Retenção - migrado
+   ✅ Lead 149862: Lorena Miserendino - Bela Laser - migrado
+   ✅ Lead 149882: Carina Furlan - migrado
+   ✅ Lead 149896: Debora Dubay - Retenção - migrado
+   ✅ Lead 149938: Kariny Gusmão Maluf - Retenção - migrado
+   ✅ Lead 150786: Julia M Mendonça - Bela Laser - migrado
+   ✅ Lead 150998: Ana C - migrado
+   ✅ Lead 151190: CAMILA ISABELLE DE MORAES MARI - Retenção - migrado
+   ✅ Lead 151666: Isabela Freire - Retenção - migrado
+   ✅ Lead 152170: Ariadyne Nails - Bela Laser - migrado
+   ✅ Lead 152364: Convidado - Bela Laser - migrado
+   ✅ Lead 152376: Néia☀️ - Bela Laser - migrado
+   ✅ Lead 152388: Lorramy Cristofolli - Bela Laser - migrado
+   ✅ Lead 152418: Gie - Bela Laser - migrado
+   ✅ Lead 152450: Nara❤️ - Bela Laser - migrado
+   ✅ Lead 152468: A - Bela Laser - migrado
+   ✅ Lead 152554: Juliana - migrado
+   ✅ Lead 152570: Miih - Bela Laser - migrado
+   ✅ Lead 152642: Marcela - Bela Laser - migrado
+   ✅ Lead 153058: Milene Martins - Retenção - migrado
+   ✅ Lead 153078: Vânia - migrado
+   ✅ Lead 153132: Roseane Paula - Retenção - migrado
+   ✅ Lead 153306: Danila Lopes - Bela Laser - migrado
+   ✅ Lead 153532: Klara - Retenção - migrado
+   ✅ Lead 153602: Graciele Ribeiro - Retenção - migrado
+   ✅ Lead 153628: Sayonara Rocha - Bela Laser - migrado
+   ✅ Lead 153640: . - Bela Laser - migrado
+   ✅ Lead 153684: edina silva - Bela Laser - migrado
+   ✅ Lead 153764: Ana Carolina✨ - migrado
+   ✅ Lead 153850: Elizah Ramires - migrado
+   ✅ Lead 154064: Ana Beatriz - migrado
+   ✅ Lead 154202: MATEUS BENICIO QUEIROZ DE FREITAS - Retenção - migrado
+   ✅ Lead 154226: M - Bela Laser - migrado
+   ✅ Lead 154320: Lucimeire Lima - Bela Laser - migrado
+   ✅ Lead 154460: elizetemariano20 - Retenção - migrado
+   ✅ Lead 154548: FABIANA PEREIRA DA SILVA SANTOS Pereira - Retenção - migrado
+   ✅ Lead 154572: Adriane Caroline - Retenção - migrado
+   ✅ Lead 154574: Ju - Retenção - migrado
+   ✅ Lead 154656: Thaysa - Retenção - migrado
+   ✅ Lead 154662: Wilza - migrado
+   ✅ Lead 154686: Damaris Barreira - Retenção - migrado
+   ✅ Lead 154760: mk - Retenção - migrado
+   ✅ Lead 154778: ELIKA ALBUQUERQUE DA SILVA - Retenção - migrado
+   ✅ Lead 154854: Anna Luiza - Retenção - migrado
+   ✅ Lead 155030: Ana - migrado
+   ✅ Lead 155110: Karina Saldanha - migrado
+   ✅ Lead 155142: ANNA✨✨ - Retenção - migrado
+   ✅ Lead 155188: Meire Martinez - Retenção - migrado
+   ✅ Lead 155386: Fernanda Escouto - Bela Laser - migrado
+   ✅ Lead 155400: NIRTEIA CARLA DE MIRANDA - migrado
+   ✅ Lead 155450: ⭐ - Bela Laser - migrado
+   ✅ Lead 155464: Sara Centenaro - Bela Laser - migrado
+   ✅ Lead 155474: KATIUCE MERCADO - migrado
+   ✅ Lead 155970: Convidado - Retenção - migrado
+   ✅ Lead 156042: Regianne - Bela Laser - migrado
+   ✅ Lead 156172: Convidado - Retenção - migrado
+   ✅ Lead 156210: Natalia - Retenção - migrado
+   ✅ Lead 156346: Thayna Bastos - Bela Laser - migrado
+   ✅ Lead 156348: Ana Paula C Magalhães - Retenção - migrado
+   ✅ Lead 156460: good - Retenção - migrado
+   ✅ Lead 156476: Rafaelly - Retenção - migrado
+   ✅ Lead 156642: KARINA KARELL DE SIQUEIRA - Retenção - migrado
+   ✅ Lead 156728: Keila - Bela Laser - migrado
+   ✅ Lead 156868: Drica❤️ - Bela Laser - migrado
+   ✅ Lead 156962: Lari - Bela Laser - migrado
+   ✅ Lead 156998: Dhay - Retenção - migrado
+   ✅ Lead 157014: Heloisa✨ - Retenção - migrado
+   ✅ Lead 157068: Tatiane - Retenção - migrado
+   ✅ Lead 157108: Carla - Retenção - migrado
+   ✅ Lead 157136: Glaziele - Bela Laser - migrado
+   ✅ Lead 157150: Evellyn - Bela Laser - migrado
+   ✅ Lead 157244: REJANE LEA MAGALHAES DE AMORIM SILVA - Retenção - migrado
+   ✅ Lead 157284: Hevelyn Maia - Retenção - migrado
+   ✅ Lead 157398: Danielle/Marcia - Retenção - migrado
+   ✅ Lead 157422: Rosenir - Retenção - migrado
+   ✅ Lead 157528: Gabi - Bela Laser - migrado
+   ✅ Lead 157530: PATRICIA BORGES DE LIMA - migrado
+   ✅ Lead 157572: DANIELLE MARTINS MORAIS - migrado
+   ✅ Lead 157880: luciene luna - Retenção - migrado
+   ✅ Lead 157882: Marciely - Retenção - migrado
+   ✅ Lead 157910: vendas - Retenção - migrado
+   ✅ Lead 158180: Paty☺️ - Bela Laser - migrado
+   ✅ Lead 158202: Gil - Bela Laser - migrado
+   ✅ Lead 158206: Anelise - migrado
+   ✅ Lead 158208: . - Bela Laser - migrado
+   ✅ Lead 158216: Jeisy Oliveira - Bela Laser - migrado
+   ✅ Lead 158248: Lanny -vi - Bela Laser - migrado
+   ✅ Lead 158288: danilemes - Retenção - migrado
+   ✅ Lead 158434: NATALIA MAGALHAES AQUINO - Retenção - migrado
+   ✅ Lead 158666: Romenia Amorim - Bela Laser - migrado
+   ✅ Lead 158698: Sophia Albuez - Retenção - migrado
+   ✅ Lead 158738: . - Bela Laser - migrado
+   ✅ Lead 158842: grazi - migrado
+   ✅ Lead 158966: KELLY CRISTINA SILVA AMARAL - migrado
+   ✅ Lead 159158: Nayara - Bela Laser - migrado
+   ✅ Lead 159166: Jo - migrado
+   ✅ Lead 159568: Ana - Bela Laser - migrado
+   ✅ Lead 159742: Rejayne Bastos - Bela Laser - migrado
+   ✅ Lead 159908: Point Açaí - Bela Laser - migrado
+   ✅ Lead 159956: Geiza - Bela Laser - migrado
+   ✅ Lead 160096: Dane Oliveira ✨ - Bela Laser - migrado
+   ✅ Lead 160168: Ké Mendonça - Bela Laser - migrado
+   ✅ Lead 160176: Rosimeyre - Bela Laser - migrado
+   ✅ Lead 160194: Cris - Bela Laser - migrado
+   ✅ Lead 160302: Edinalva Silva Pedro Tava - Bela Laser - migrado
+   ✅ Lead 160406: . - Bela Laser - migrado
+   ✅ Lead 160650: DN - Bela Laser - migrado
+   ✅ Lead 160914: . - Bela Laser - migrado
+   ✅ Lead 161088: Ju - migrado
+   ✅ Lead 161090: ISABELE CARDOSO DO VALLE - migrado
+   ✅ Lead 161426: ~Tainá - Bela Laser - migrado
+   ✅ Lead 161460: Camila - Bela Laser - migrado
+   ✅ Lead 161472: KARINA KARELL DE SIQUEIRA - migrado
+   ✅ Lead 161608: Ana Luiza - Bela Laser - migrado
+   ✅ Lead 161644: Bruna - Bela Laser - migrado
+   ✅ Lead 161854: ㅤ - Bela Laser - migrado
+   ✅ Lead 161884: ... - Bela Laser - migrado
+   ✅ Lead 161888: Alessandra Dantas Mendes - Bela Laser - migrado
+   ✅ Lead 161896: Kamilly Dias - Bela Laser - migrado
+   ✅ Lead 161920: Lilian Squinelo - migrado
+   ✅ Lead 161954: CRISTINA PATRICIA SOUZA DAMBROS - migrado
+   ✅ Lead 162016: Geovana Godoy - migrado
+   ✅ Lead 162134: Mary - Bela Laser - migrado
+   ✅ Lead 162192: Fernanda Góis - Bela Laser - migrado
+   ✅ Lead 162270: Milka Pires - migrado
+   ✅ Lead 162290: 01vivihhh - Bela Laser - migrado
+   ✅ Lead 162338: marta - Bela Laser - migrado
+   ✅ Lead 162374: Vitoria - Bela Laser - migrado
+   ✅ Lead 162508: Castanho - Bela Laser - migrado
+   ✅ Lead 162524: Ateliê Choklad - migrado
+   ✅ Lead 162532: Convidado - Bela Laser - migrado
+   ✅ Lead 162650: Sirlei - Bela Laser - migrado
+   ✅ Lead 162656: GRASIELA ANTUNES DA SILVA - migrado
+   ✅ Lead 162718: P R A T E S✌️ - Bela Laser - migrado
+   ✅ Lead 162748: Ariane Moraes - Bela Laser - migrado
+   ✅ Lead 162772: Juliana Cardoso - Bela Laser - migrado
+   ✅ Lead 162816: Ricardo - Bela Laser - migrado
+   ✅ Lead 162820: Tiao - Bela Laser - migrado
+
+🔍 Buscando leads com campanha 8028 → 8026 (Dia dos Namorados)...
+   ✅ Nenhum lead encontrado
+
+🔍 Buscando leads com campanha 7432 → 7422 (Botox)...
+   📋 22 leads encontrados
+   ✅ Lead 147598: Franciana Carvalho - migrado
+   ✅ Lead 148436: Բ૯૨ʍα૨Ƭiทઽ - Retenção - migrado
+   ✅ Lead 152860: JOSE DE SOUZA ALVES - migrado
+   ✅ Lead 154490: Adair - migrado
+   ✅ Lead 154544: Eni Marquetti - Retenção - migrado
+   ✅ Lead 154802: Jô - Retenção - migrado
+   ✅ Lead 154822: Deize Lopes - migrado
+   ✅ Lead 155470: Graci - migrado
+   ✅ Lead 156036: Cilene Brito - Retenção - migrado
+   ✅ Lead 156068: JACK - migrado
+   ✅ Lead 156690: KAROL Free⛽️ - migrado
+   ✅ Lead 158682: Lulopes️️ - migrado
+   ✅ Lead 160204: Noeme Gomes - migrado
+   ✅ Lead 160656: Marcia Barros - migrado
+   ✅ Lead 160834: @val - migrado
+   ✅ Lead 161484: Katiene - migrado
+   ✅ Lead 161880: Eu uso lc - migrado
+   ✅ Lead 161882: Jack Ayala - Clinica SPA - API Oficial - migrado
+   ✅ Lead 162260: Doris Pimenta - Clinica SPA - API Oficial - migrado
+   ✅ Lead 162344: Vera Lucia Rodrigues - migrado
+   ✅ Lead 162454: Murta - migrado
+   ✅ Lead 162956: EDNA APARECIDA - migrado
+
+🔍 Buscando leads com campanha 7276 → 7266 (Blefaroplastia)...
+   📋 18 leads encontrados
+   ✅ Lead 146754: Ana Paula Arruda - migrado
+   ✅ Lead 148462: Giselly Vieira - migrado
+   ✅ Lead 149500: Zirlane de Fátima Ferreir - Clinica SPA - API Oficial - migrado
+   ✅ Lead 149968: Suzana - migrado
+   ✅ Lead 151250: Malubarros Barros - Retenção - migrado
+   ✅ Lead 153626: regina oliveira - Retenção - migrado
+   ✅ Lead 155408: Maria Ivete Chamiski - migrado
+   ✅ Lead 155992: Leila Bispo - Retenção - migrado
+   ✅ Lead 156494: Cátia Camargo - Retenção - migrado
+   ✅ Lead 156950: Nubia - Retenção - migrado
+   ✅ Lead 158156: Julia Maria Estética - Clinica SPA - API Oficial - migrado
+   ✅ Lead 158342: +5566996393163 - migrado
+   ✅ Lead 158634: Paty - migrado
+   ✅ Lead 158656: Roseli Schuster - migrado
+   ✅ Lead 158884: Ana Paula Formiga - Clinica SPA - API Oficial - migrado
+   ✅ Lead 159560: Eliete lopes - migrado
+   ✅ Lead 159566: ClauLemes - migrado
+   ✅ Lead 160136: Leandra Lima - migrado
+
+🔍 Buscando leads com campanha 8210 → 8202 (Ácido Hialurônico)...
+   ✅ Nenhum lead encontrado
+
+🔍 Buscando leads com campanha 7318 → 7316 (Soft Lift)...
+   📋 1 leads encontrados
+   ✅ Lead 152332: Tudo Posso Naquele Que Me - migrado
+
+🔍 Buscando leads com campanha 8216 → 8208 (Rinomodelação)...
+   📋 1 leads encontrados
+   ✅ Lead 156694: Ana Paula - migrado
+
+🔍 Buscando leads com campanha 7480 → 7478 (Zfield)...
+   ✅ Nenhum lead encontrado
+
+🔍 Buscando leads com campanha 7354 → 7352 (Power Shape)...
+   ✅ Nenhum lead encontrado
+
+🔍 Buscando leads com campanha 7360 → 7358 (Não veio por campanha)...
+   📋 176 leads encontrados
+   ✅ Lead 147136: +5545999520362 - migrado
+   ✅ Lead 147222: Fabiana CORREA - migrado
+   ✅ Lead 147342: Débora Griggi - migrado
+   ✅ Lead 147378: Juraci - migrado
+   ✅ Lead 147386: RAFAELA JESUS DE FIGUEIREDO - migrado
+   ✅ Lead 147430: Luma Barros - migrado
+   ✅ Lead 147584: ANA BARBARA FERREIRA MARTINS - migrado
+   ✅ Lead 147666: Larissa Morimoto - Clinica SPA - API Oficial - migrado
+   ✅ Lead 147680: MARIA HELENA MARTINS DE OLIVEIRA A FARIAS Helena - migrado
+   ✅ Lead 147868: MARIA ANGELICA LIESEMBERG STEFANINI - migrado
+   ✅ Lead 147892: ELOHA VAZ SILVA SIQUEIRA - Retenção - migrado
+   ✅ Lead 148000: Mel - migrado
+   ✅ Lead 148418: LUANNA GATTO SANSAO - migrado
+   ✅ Lead 148662: Ariane Marques - migrado
+   ✅ Lead 148816: Fabiana - migrado
+   ✅ Lead 148826: DANIELY SIQUEIRA DE SOUSA Sousa - Retenção - migrado
+   ✅ Lead 148828: Francy - migrado
+   ✅ Lead 148832: LOANDA MARIA GOMES CHEIM - migrado
+   ✅ Lead 148838: Camila❤️ - migrado
+   ✅ Lead 148840: Amanda Martins - migrado
+   ✅ Lead 148858: DGF TRT 23 - Luciane - migrado
+   ✅ Lead 148904: Ludmylla Cintra - migrado
+   ✅ Lead 149022: Maria Fernanda - Clinica SPA - API Oficial - migrado
+   ✅ Lead 149068: Micaela Pereira. - Retenção - migrado
+   ✅ Lead 149070: Pedro Henrique Meira - Retenção - migrado
+   ✅ Lead 149092: Claudineli Rosa - migrado
+   ✅ Lead 149098: GABRIELA DIERINGS CORTES - migrado
+   ✅ Lead 149104: Maria - Clinica SPA - API Oficial - migrado
+   ✅ Lead 149402: LEVI RIBEIRO JUNIOR - migrado
+   ✅ Lead 149404: ISABELA CAMARA DE SANTANA MENEZES - Retenção - migrado
+   ✅ Lead 149432: Maria - migrado
+   ✅ Lead 149484: +55 65 9918-3117 - Retenção - migrado
+   ✅ Lead 149496: Isabella Larica - migrado
+   ✅ Lead 149516: Leticia Gavin - Retenção - migrado
+   ✅ Lead 149612: Ana Paula T L V - migrado
+   ✅ Lead 149680: Roana - migrado
+   ✅ Lead 149688: ANILZA FERREIRA DE ARRUDA - migrado
+   ✅ Lead 149994: Jheniffer Flores - Retenção - migrado
+   ✅ Lead 150002: bianca araujo monteiro - migrado
+   ✅ Lead 150064: Luziane Castro - migrado
+   ✅ Lead 150086: Jack - migrado
+   ✅ Lead 150148: JAQUELINE SIMAO - migrado
+   ✅ Lead 150222: Cristiane Pinheiro - Clinica SPA - API Oficial - migrado
+   ✅ Lead 150236: ARIELLY DA SILVA ARAUJO - migrado
+   ✅ Lead 150278: Isa - Retenção - migrado
+   ✅ Lead 150354: SUZANA SILVA - migrado
+   ✅ Lead 150366: Lah - migrado
+   ✅ Lead 150406: Samuel - migrado
+   ✅ Lead 150428: . - migrado
+   ✅ Lead 150434: VITÓRIA ABREU - migrado
+   ✅ Lead 150438: Valdilene - migrado
+   ✅ Lead 150440: Rebeca Pimentel - migrado
+   ✅ Lead 150448: +55 65 9219-9565 - Retenção - migrado
+   ✅ Lead 150454: +55 66 9926-7773 - Retenção - migrado
+   ✅ Lead 150466: NATHALIA GOMES MONTEIRO LOPES DA COSTA - migrado
+   ✅ Lead 150478: Maria Clara - Bela Laser - migrado
+   ✅ Lead 150498: Alexandre Madeiros - migrado
+   ✅ Lead 150534: Cristiany - migrado
+   ✅ Lead 150616: FERNANDO JUNIOR DE OLIVEIRA CURVO - migrado
+   ✅ Lead 150628: Bianca Marques - migrado
+   ✅ Lead 150644: CAUANA BEZERRA GOMES - migrado
+   ✅ Lead 150664: MALU CARMO DOS SANTOS - migrado
+   ✅ Lead 150698: MARCELO LUCAS DA SILVA - migrado
+   ✅ Lead 150704: PAMELLA ALMEIDA DE PAULA - migrado
+   ✅ Lead 150706: Maria Clara - migrado
+   ✅ Lead 150710: . - Clinica SPA - API Oficial - migrado
+   ✅ Lead 150724: Giovana Tibaldi - migrado
+   ✅ Lead 150798: MARIANA DA GUIA FRANCA - migrado
+   ✅ Lead 150802: Nutri Maria Eduarda Holz - migrado
+   ✅ Lead 150820: MARIA ANTONIA FONSECA LOUREIRO - migrado
+   ✅ Lead 150828: CESAR LUIS CONCEICAO SILVA - migrado
+   ✅ Lead 150838: ANDRESSA SALES - migrado
+   ✅ Lead 150852: Erika - migrado
+   ✅ Lead 150884: RENATA THABATA COSTA MORATO - migrado
+   ✅ Lead 150902: SILVANIA PUCHALLE SAYED - migrado
+   ✅ Lead 150950: KARLA JULIANA MAGRI BUSS CRUZ - migrado
+   ✅ Lead 151004: MARIANA SILVA CARAN GOMES - migrado
+   ✅ Lead 151010: Emanuelli - migrado
+   ✅ Lead 151014: Lorena Furlan - migrado
+   ✅ Lead 151026: Tairâne Souza - migrado
+   ✅ Lead 151036: Wendy Grachick - migrado
+   ✅ Lead 151170: LUCIANA LIBANE DUARTE - Retenção - migrado
+   ✅ Lead 151174: Guest - migrado
+   ✅ Lead 151184: Monize Barros - [Powerzap] Convenios - migrado
+   ✅ Lead 151192: Mirella - migrado
+   ✅ Lead 151244: Adri Cakes 
+
+Adrieli Consoli - migrado
+   ✅ Lead 151254: KEREN BARBARA GONÇALVES DOS SANTOS - migrado
+   ✅ Lead 151270: SAMIRA TAVARES DUARTE TOLEDO PIZZA - migrado
+   ✅ Lead 151302: YASMINN FERRER FARINA - migrado
+   ✅ Lead 151308: Angélica Vieira - migrado
+   ✅ Lead 151320: Lara Belizario - Retenção - migrado
+   ✅ Lead 151368: ZULEIDE DA SILVA RAMOS - migrado
+   ✅ Lead 151370: Terapia Com Magia - migrado
+   ✅ Lead 151406: . - migrado
+   ✅ Lead 151718: Stephanie Carvalho - Retenção - migrado
+   ✅ Lead 151724: Marcelle Malaquias - Retenção - migrado
+   ✅ Lead 151726: Zózima - migrado
+   ✅ Lead 151742: alanys nunes - Retenção - migrado
+   ✅ Lead 151868: Pamela Ribeiro - migrado
+   ✅ Lead 151876: Susan Mara - migrado
+   ✅ Lead 151878: Aislany Camilla - migrado
+   ✅ Lead 151882: Kerlin Essi - migrado
+   ✅ Lead 151902: AMANDA EDUARDA PUCHALLE SAYED - migrado
+   ✅ Lead 151908: Miriam - migrado
+   ✅ Lead 151938: Nelcy - migrado
+   ✅ Lead 152002: Paula Pilatti - migrado
+   ✅ Lead 152006: Denyse Cunha - migrado
+   ✅ Lead 152018: +55 65 8422-8860 - Bela Laser - migrado
+   ✅ Lead 152020: GILVANIL RAMALHO - migrado
+   ✅ Lead 152024: Mirllen - migrado
+   ✅ Lead 152026: Vilma Paiva - Retenção - migrado
+   ✅ Lead 152030: Adri - migrado
+   ✅ Lead 152040: Sandra ️ - migrado
+   ✅ Lead 152042: Júlia Rodrigues! - migrado
+   ✅ Lead 152054: L&amp;amp;N SALGADO - migrado
+   ✅ Lead 152062: ‍ - migrado
+   ✅ Lead 152090: Eder Soares - migrado
+   ✅ Lead 152110: Eliede - migrado
+   ✅ Lead 152124: 5565992793411 - migrado
+   ✅ Lead 152130: Quedma Guimarães - migrado
+   ✅ Lead 152138: LINO DO NASCIMENTO JUNIOR - Retenção - migrado
+   ✅ Lead 152146: Nubia - Clinica SPA - API Oficial - migrado
+   ✅ Lead 152154: Mayara Campos - migrado
+   ✅ Lead 152166: LESSANDRA LETICIA FACHINELLO - migrado
+   ✅ Lead 152172: Lua - Retenção - migrado
+   ✅ Lead 152190: Juliana Spolidoro - Retenção - migrado
+   ✅ Lead 152192: fabiociadaenergia - migrado
+   ✅ Lead 152204: Eng. Diego Fernando - migrado
+   ✅ Lead 152206: . - Retenção - migrado
+   ✅ Lead 152736: TATIANE SILVA TAGLIARI MARQUETTI Marquetti - migrado
+   ✅ Lead 152748: Hellen Oliveira - migrado
+   ✅ Lead 152762: Vanessa Cristina - migrado
+   ✅ Lead 152856: Ana - migrado
+   ✅ Lead 152874: Tiago - migrado
+   ✅ Lead 152906: Raissa Rodrigues - Retenção - migrado
+   ✅ Lead 152984: Patrícia - migrado
+   ✅ Lead 153130: Fran - migrado
+   ✅ Lead 153484: Tatiani Giacomeli - migrado
+   ✅ Lead 153538: Carol Oliveira - migrado
+   ✅ Lead 153580: ANA PAULA VULPI A - migrado
+   ✅ Lead 153646: Edla Jesus✨ - migrado
+   ✅ Lead 153714: BP - migrado
+   ✅ Lead 153812: Fábio H. - migrado
+   ✅ Lead 153814: Marcely Santos - migrado
+   ✅ Lead 153858: Ellen Kenia - migrado
+   ✅ Lead 153960: SIMONE DE FATIMA FRANCESCHINI - migrado
+   ✅ Lead 154010: Ana Paula - migrado
+   ✅ Lead 154048: Laços Cerimonial - Clinica SPA - API Oficial - migrado
+   ✅ Lead 154148: Elicássia - migrado
+   ✅ Lead 154394: PAULA MARQUES SANTOS - migrado
+   ✅ Lead 154516: LAIS ARCANJO FIDELIS - migrado
+   ✅ Lead 154732: Suzana Redivo - migrado
+   ✅ Lead 154750: costa - Retenção - migrado
+   ✅ Lead 154782: Vivi ‍‍‍️ - Clinica SPA - API Oficial - migrado
+   ✅ Lead 154842: Alexandre Thomaz - migrado
+   ✅ Lead 154844: Taciana Matter - migrado
+   ✅ Lead 155036: ANA RITA LANA PASINATO Rita - migrado
+   ✅ Lead 155610: Chat Ai - migrado
+   ✅ Lead 156396: Victor Cesar de Paula Cesar - migrado
+   ✅ Lead 156722: Ana Clara Sandri - migrado
+   ✅ Lead 156972: Priscilla Campos - migrado
+   ✅ Lead 157672: taynara. - migrado
+   ✅ Lead 158302: Guilherme Ribeiro - migrado
+   ✅ Lead 159550: Priscilla Campos - migrado
+   ✅ Lead 159616: Guest - migrado
+   ✅ Lead 159706: Gabrielly - Bela Laser - migrado
+   ✅ Lead 159738: Regineia Rossini - Bela Laser - migrado
+   ✅ Lead 160056: Sheila Gieseler - Retenção - migrado
+   ✅ Lead 160666: Jose roberto - Bela Laser - migrado
+   ✅ Lead 160668: ELEONORA PEDROSO DE BARROS C E SILVA BELLO - migrado
+   ✅ Lead 160734: 556592688340 Informa - migrado
+   ✅ Lead 161218: LUCIANA SAMPAIO CUNHA DA SILVA - migrado
+   ✅ Lead 162470: 447710173736 Business - migrado
+   ✅ Lead 163148: Letícia Alcântara - Canal Aberto - Instagram - migrado
+   ✅ Lead 163254: Guest - Canal Aberto - Instagram - migrado
+   ✅ Lead 163364: Ruan - migrado
+
+🔍 Buscando leads com campanha 7366 → 7364 (Heccus)...
+   ✅ Nenhum lead encontrado
+
+============================================================
+RESUMO DA MIGRAÇÃO
+============================================================
+📋 Total de leads encontrados: 598
+✅ Atualizados: 598
+❌ Erros: 0
+
+📄 Relatório salvo em: reports/migration_apply_20260218_171954.csv

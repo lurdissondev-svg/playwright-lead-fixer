@@ -1,0 +1,91 @@
+
+============================================================
+MIGRAÇÃO DE IDs DE CAMPANHA
+============================================================
+
+⚠️  MODO DRY-RUN: Nenhuma alteração será feita
+📅 Período: 2025-01-01 a 2025-12-31
+🔄 25 IDs para migrar
+
+🔍 Buscando leads com campanha 7426 → 7416 (Massagem Cranio Facial)...
+   ✅ Nenhum lead encontrado
+
+🔍 Buscando leads com campanha 7428 → 7418 (Massagem com Pindas)...
+   ✅ Nenhum lead encontrado
+
+🔍 Buscando leads com campanha 7430 → 7420 (Massagem Relaxante)...
+   ✅ Nenhum lead encontrado
+
+🔍 Buscando leads com campanha 7302 → 7300 (Day Spa de Aniversário)...
+   ✅ Nenhum lead encontrado
+
+🔍 Buscando leads com campanha 7434 → 7424 (Geral)...
+   ✅ Nenhum lead encontrado
+
+🔍 Buscando leads com campanha 7690 → 7688 (Face Skin Koreano)...
+   ✅ Nenhum lead encontrado
+
+🔍 Buscando leads com campanha 7720 → 7718 (Chikungunya)...
+   ✅ Nenhum lead encontrado
+
+🔍 Buscando leads com campanha 7348 → 7346 (Ultraforme III)...
+   ✅ Nenhum lead encontrado
+
+🔍 Buscando leads com campanha 7324 → 7322 (Limpeza de Pele)...
+   ✅ Nenhum lead encontrado
+
+🔍 Buscando leads com campanha 7412 → 7410 (Fotona)...
+   ✅ Nenhum lead encontrado
+
+🔍 Buscando leads com campanha 7342 → 7340 (Volnewmer)...
+   ✅ Nenhum lead encontrado
+
+🔍 Buscando leads com campanha 7474 → 7472 (Melasma)...
+   ✅ Nenhum lead encontrado
+
+🔍 Buscando leads com campanha 7714 → 7712 (Pure Skin Ritual)...
+   ✅ Nenhum lead encontrado
+
+🔍 Buscando leads com campanha 7704 → 7700 (Drenagem)...
+   ✅ Nenhum lead encontrado
+
+🔍 Buscando leads com campanha 3306 → 3720 (Depilação a Laser)...
+   ✅ Nenhum lead encontrado
+
+🔍 Buscando leads com campanha 8028 → 8026 (Dia dos Namorados)...
+   ✅ Nenhum lead encontrado
+
+🔍 Buscando leads com campanha 7432 → 7422 (Botox)...
+   ✅ Nenhum lead encontrado
+
+🔍 Buscando leads com campanha 7276 → 7266 (Blefaroplastia)...
+   ✅ Nenhum lead encontrado
+
+🔍 Buscando leads com campanha 8210 → 8202 (Ácido Hialurônico)...
+   ✅ Nenhum lead encontrado
+
+🔍 Buscando leads com campanha 7318 → 7316 (Soft Lift)...
+   ✅ Nenhum lead encontrado
+
+🔍 Buscando leads com campanha 8216 → 8208 (Rinomodelação)...
+   ✅ Nenhum lead encontrado
+
+🔍 Buscando leads com campanha 7480 → 7478 (Zfield)...
+   ✅ Nenhum lead encontrado
+
+🔍 Buscando leads com campanha 7354 → 7352 (Power Shape)...
+   ✅ Nenhum lead encontrado
+
+🔍 Buscando leads com campanha 7360 → 7358 (Não veio por campanha)...
+   ✅ Nenhum lead encontrado
+
+🔍 Buscando leads com campanha 7366 → 7364 (Heccus)...
+   ✅ Nenhum lead encontrado
+
+============================================================
+RESUMO DA MIGRAÇÃO
+============================================================
+📋 Total de leads encontrados: 0
+🔄 Pendentes (dry-run): 0
+
+📄 Relatório salvo em: reports/migration_dryrun_20260218_170621.csv

@@ -1,0 +1,195 @@
+- generic [ref=e3]:
+  - generic [ref=e5]:
+    - link "Bitrix 24" [ref=e10] [cursor=pointer]:
+      - /url: /
+      - generic [ref=e11]: Bitrix
+      - generic [ref=e12]: "24"
+    - generic [ref=e13]:
+      - generic [ref=e14]:
+        - list [ref=e15]:
+          - listitem [ref=e16]:
+            - link "Messenger" [ref=e17] [cursor=pointer]:
+              - /url: /online/
+              - generic [ref=e20]: Messenger
+          - listitem [ref=e23]:
+            - link "Feed" [ref=e24] [cursor=pointer]:
+              - /url: /stream/
+              - generic [ref=e27]: Feed
+          - listitem [ref=e30]:
+            - link "CRM" [ref=e31] [cursor=pointer]:
+              - /url: /crm/lead/?redirect_to
+              - generic [ref=e34]: CRM
+          - listitem [ref=e37]:
+            - link "Colaboradores" [ref=e38] [cursor=pointer]:
+              - /url: /company/
+              - generic [ref=e41]: Colaboradores
+          - listitem [ref=e44]:
+            - link "Automação" [ref=e45] [cursor=pointer]:
+              - /url: /bizproc/userprocesses/
+              - generic [ref=e48]: Automação
+          - listitem [ref=e51]:
+            - link "Recursos para desenvolvedores" [ref=e52] [cursor=pointer]:
+              - /url: /devops/
+              - generic [ref=e55]: Recursos para desenvolvedores
+          - listitem [ref=e58]:
+            - link "Lousas" [ref=e59] [cursor=pointer]:
+              - /url: /company/personal/user/77576/disk/boards/?c_section=left_menu
+              - generic [ref=e62]: Lousas
+          - listitem [ref=e65]:
+            - link "Meta Individual - Paciente novo Protocolo" [ref=e66] [cursor=pointer]:
+              - /url: /crm/reports/report/view/562/
+              - generic [ref=e69]: Meta Individual - Paciente novo Protocolo
+          - listitem [ref=e72]:
+            - link "Meta Individual - Recall Protocolo" [ref=e73] [cursor=pointer]:
+              - /url: /crm/reports/report/view/560/
+              - generic [ref=e76]: Meta Individual - Recall Protocolo
+          - listitem [ref=e79]:
+            - link "Meta Individual - Venda de Voucher" [ref=e80] [cursor=pointer]:
+              - /url: /crm/reports/report/view/620/
+              - generic [ref=e83]: Meta Individual - Venda de Voucher
+          - listitem [ref=e86]:
+            - link "Meta Individual - Recall Atendimento" [ref=e87] [cursor=pointer]:
+              - /url: /crm/reports/report/view/746/?set_filter=Y&sort_id=4&sort_type=DESC&F_DATE_TYPE=all&F_DATE_FROM=&F_DATE_TO=&F_DATE_DAYS=&filter%5B0%5D%5B2%5D=01%2F11%2F2025&filter%5B0%5D%5B3%5D=10%2F11%2F2025&filter%5B0%5D%5B4%5D=&save=Y&any=view%2F746%2F&current_fieldset=SOCSERV
+              - generic [ref=e90]: Meta Individual - Recall Atendimento
+          - listitem [ref=e93]:
+            - link "Meta individual - Paciente Novo Atendimento" [ref=e94] [cursor=pointer]:
+              - /url: /crm/reports/report/view/658/?set_filter=Y&sort_id=4&sort_type=DESC&F_DATE_TYPE=all&F_DATE_FROM=&F_DATE_TO=&F_DATE_DAYS=&filter%5B0%5D%5B1%5D=01%2F11%2F2025&filter%5B0%5D%5B2%5D=10%2F11%2F2025&filter%5B0%5D%5B4%5D=&save=Y&any=view%2F658%2F&SHOWALL_1=1
+              - generic [ref=e97]: Meta individual - Paciente Novo Atendimento
+          - listitem [ref=e100]:
+            - link [ref=e101] [cursor=pointer]:
+              - /url: /company/personal/user/77576/tasks/task/edit/0/?ta_sec=tasks&ta_el=left_menu&miniform=true
+            - link "Tarefas e Projetos" [ref=e103] [cursor=pointer]:
+              - /url: /company/personal/user/77576/tasks/?ta_sec=left_menu
+              - generic [ref=e106]: Tarefas e Projetos
+          - listitem [ref=e109]:
+            - link "Colaboração" [ref=e110] [cursor=pointer]:
+              - /url: ""
+              - generic [ref=e113]: Colaboração
+          - listitem [ref=e118]:
+            - list [ref=e119]:
+              - listitem [ref=e120]:
+                - link [ref=e121] [cursor=pointer]:
+                  - /url: /company/personal/user/77576/calendar/?EVENT_ID=NEW
+                - link "Calendário" [ref=e123] [cursor=pointer]:
+                  - /url: /company/personal/user/77576/calendar/
+                  - generic [ref=e126]: Calendário
+              - listitem [ref=e129]:
+                - link "Drive" [ref=e130] [cursor=pointer]:
+                  - /url: /company/personal/user/77576/disk/path/
+                  - generic [ref=e133]: Drive
+              - listitem [ref=e136]:
+                - link "Documentos" [ref=e137] [cursor=pointer]:
+                  - /url: /company/personal/user/77576/disk/documents/?st[tool]=docs&st[category]=docs&st[event]=open_section&st[c_section]=left_menu
+                  - generic [ref=e140]: Documentos
+              - listitem [ref=e143]:
+                - link "E-mail" [ref=e144] [cursor=pointer]:
+                  - /url: /mail/?source=left_menu
+                  - generic [ref=e147]: E-mail
+          - listitem [ref=e150]:
+            - link "Aplicativos" [ref=e151] [cursor=pointer]:
+              - /url: ""
+              - generic [ref=e154]: Aplicativos
+          - listitem [ref=e159]:
+            - list [ref=e160]:
+              - listitem [ref=e161]:
+                - link "PowerZap WhatsApp API" [ref=e162] [cursor=pointer]:
+                  - /url: /marketplace/app/72/
+                  - generic [ref=e165]: PowerZap WhatsApp API
+              - listitem [ref=e168]:
+                - link "WhatsApp por Whatcrm" [ref=e169] [cursor=pointer]:
+                  - /url: /marketplace/app/104/
+                  - generic [ref=e172]: WhatsApp por Whatcrm
+              - listitem [ref=e175]:
+                - link "Conexões MCP" [ref=e176] [cursor=pointer]:
+                  - /url: /mcp/
+                  - generic [ref=e179]: Conexões MCP
+          - listitem [ref=e182]:
+            - link "Agendamento" [ref=e183] [cursor=pointer]:
+              - /url: /booking/
+              - generic [ref=e186]: Agendamento
+          - listitem [ref=e189]:
+            - link "Criador de BI" [ref=e190] [cursor=pointer]:
+              - /url: /bi/dashboard
+              - generic [ref=e193]: Criador de BI
+          - listitem [ref=e196]:
+            - link "Collabs" [ref=e197] [cursor=pointer]:
+              - /url: /online/?IM_COLLAB
+              - generic [ref=e200]: Collabs
+          - listitem [ref=e203]:
+            - link "Trello data migration" [ref=e204] [cursor=pointer]:
+              - /url: /marketplace/app/74/
+              - generic [ref=e207]: Trello data migration
+          - listitem [ref=e210]:
+            - link "Assinatura eletrônica para RH" [ref=e211] [cursor=pointer]:
+              - /url: /sign/b2e/
+              - generic [ref=e214]: Assinatura eletrônica para RH
+          - listitem [ref=e217]:
+            - link "Wazzup (WhatsApp, WhatsApp Business API, Instagram e Telegram)" [ref=e218] [cursor=pointer]:
+              - /url: /marketplace/app/2/
+              - generic [ref=e221]: Wazzup (WhatsApp, WhatsApp Business API, Instagram e Telegram)
+          - listitem [ref=e224]:
+            - link "Wazzup (WhatsApp, WhatsApp Business API, Instagram e Telegram)" [ref=e225] [cursor=pointer]:
+              - /url: /marketplace/app/110/
+              - generic [ref=e228]: Wazzup (WhatsApp, WhatsApp Business API, Instagram e Telegram)
+        - list [ref=e231]:
+          - listitem [ref=e232] [cursor=pointer]:
+            - generic [ref=e234]: Oculto
+          - listitem [ref=e236]:
+            - link "Assinatura" [ref=e237] [cursor=pointer]:
+              - /url: /settings/license.php?TARIFF_WIDGET=Y
+              - generic [ref=e240]: Assinatura
+          - listitem [ref=e243]:
+            - link "Market" [ref=e244] [cursor=pointer]:
+              - /url: /market/
+              - generic [ref=e247]: Market
+          - listitem [ref=e250]:
+            - link "Assinatura eletrônica" [ref=e251] [cursor=pointer]:
+              - /url: /sign/
+              - generic [ref=e254]: Assinatura eletrônica
+          - listitem [ref=e257]:
+            - link "Sites e lojas" [ref=e258] [cursor=pointer]:
+              - /url: /sites/
+              - generic [ref=e261]: Sites e lojas
+          - listitem [ref=e264]:
+            - link [ref=e265] [cursor=pointer]:
+              - /url: /company/personal/user/77576/groups/create/
+            - link "Grupos de Trabalho" [ref=e267] [cursor=pointer]:
+              - /url: /workgroups/
+              - generic [ref=e270]: Grupos de Trabalho
+          - listitem [ref=e271]:
+            - link "Marketing" [ref=e272] [cursor=pointer]:
+              - /url: /marketing/
+              - generic [ref=e275]: Marketing
+          - listitem [ref=e278]:
+            - link "Gerenciamento do inventário" [ref=e279] [cursor=pointer]:
+              - /url: /shop/documents/inventory/
+              - generic [ref=e282]: Gerenciamento do inventário
+      - button "Mostrar tudo" [ref=e285]:
+        - generic [ref=e289] [cursor=pointer]: Mostrar tudo
+    - button "Configurações" [ref=e292]:
+      - generic [ref=e296] [cursor=pointer]: Configurações
+  - generic [ref=e305]:
+    - banner [ref=e306]:
+      - generic [ref=e308]:
+        - textbox "procurar pessoas, documentos, e mais" [ref=e312]
+        - link "Clínica Crepaldi" [ref=e316] [cursor=pointer]:
+          - /url: /
+          - generic [ref=e318]: Clínica Crepaldi
+        - generic [ref=e321]:
+          - button "Convidar" [ref=e323] [cursor=pointer]: Convidar
+          - button "Meu plano" [ref=e325] [cursor=pointer]: Meu plano
+          - button "Ajuda" [ref=e327] [cursor=pointer]: Ajuda
+    - contentinfo [ref=e330]:
+      - generic [ref=e331]:
+        - generic [ref=e332]:
+          - link "Bitrix 24" [ref=e334] [cursor=pointer]:
+            - /url: https://www.bitrix24.com.br
+            - generic [ref=e335]:
+              - generic [ref=e336]: Bitrix
+              - generic [ref=e337]: "24"
+          - button "Português (Brasil)" [ref=e339] [cursor=pointer]
+        - generic [ref=e340]: © 2026 Bitrix24
+        - generic [ref=e341]:
+          - button "Contato do parceiro" [ref=e342] [cursor=pointer]
+          - button "Temas" [ref=e343] [cursor=pointer]
+          - button "Imprimir" [ref=e344] [cursor=pointer]
